@@ -1171,6 +1171,8 @@ github.com/go-acme/lego/v5 v5.6.0 h1:tdr1k0mPExMhqFUee09aAD8kSDcM7rha9k8IBs1wuX0
 github.com/go-acme/lego/v5 v5.6.0/go.mod h1:dAEcH4oXoMtwgnwcuSHcCSSdkc8NM0mqtfVtKQzID9c=
 github.com/go-acme/lego/v5 v5.7.0 h1:HUi0KoW7SKGD5AXrcZ66IRSW8D0rXZg5Oma8yW0j1dw=
 github.com/go-acme/lego/v5 v5.7.0/go.mod h1:QuzS7eDQ0Kl7DzoQ+2h6qsn81oCF4Hb3TsNjvYC+bTI=
+github.com/go-acme/lego/v5 v5.8.2 h1:pRf0+Tr5dBlYxvolqbNQaz0cT6aNJIWA3Bd+0Hmgvfk=
+github.com/go-acme/lego/v5 v5.8.2/go.mod h1:QuzS7eDQ0Kl7DzoQ+2h6qsn81oCF4Hb3TsNjvYC+bTI=
 github.com/go-acme/tencentclouddnspod v1.3.24 h1:uCSiOW1EJttcnOON+MVVyVDJguFL/Q4NIGkq1CrT9p8=
 github.com/go-acme/tencentclouddnspod v1.3.24/go.mod h1:RKcB2wSoZncjBA0OEFj59s1ko1XDy+ZsAtk+9uMxUF0=
 github.com/go-acme/tencentclouddnspod v1.3.131 h1:0Bd/OKGdf29c8w7CHwmZVmy+n/XEtOOv4AFhLXzm6Fw=
