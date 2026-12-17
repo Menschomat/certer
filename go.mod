@@ -5,7 +5,7 @@ go 1.26.4
 require (
 	github.com/go-acme/lego/v5 v5.10.3
 	github.com/google/uuid v1.6.0
-	golang.org/x/crypto v0.61.0
+	golang.org/x/crypto v0.62.0
 )
 
 require (
